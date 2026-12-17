@@ -1,4 +1,4 @@
-name: Native Gazebo and RViz2 commissioning
+name: Native Gazebo close-up capture
 on:
   workflow_dispatch:
   push:
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: native-gazebo-rviz
+          name: native-closeup-gazebo-rviz
           path: results/native/
       - name: Publish verified capture
         shell: bash
@@ -36,9 +36,9 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git checkout -B native-media origin/main
-            mkdir -p docs/native
-            cp /tmp/native-media/* docs/native/
-            git add docs/native/
+            mkdir -p docs/native-closeup
+            cp /tmp/native-media/* docs/native-closeup/
+            git add docs/native-closeup/
             git diff --cached --quiet && exit 0
             git commit -m "Publish actual Gazebo and RViz2 capture [skip ci]"
             if git push origin HEAD:main; then exit 0; fi

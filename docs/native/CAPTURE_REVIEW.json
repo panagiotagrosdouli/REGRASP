@@ -1,0 +1,32 @@
+{
+  "source_run": "https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50046857251",
+  "artifact": "https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50046857251/artifacts/17114215549",
+  "artifact_manifest_verified": true,
+  "artifact_video_decoded": true,
+  "artifact_frame_checked": true,
+  "window_titles": [
+    "Gazebo Sim",
+    "gazebo/demo.rviz - RViz"
+  ],
+  "bag_messages": 14660,
+  "video_duration_s": 24.5,
+  "video_dimensions": [
+    1600,
+    900
+  ],
+  "mission_passed": true,
+  "initial_z_m": 0.029911730698630734,
+  "final_z_m": 0.18163407817606925,
+  "peak_z_m": 0.1891770250278808,
+  "attempts": [
+    {
+      "family": "pinch",
+      "success": false
+    },
+    {
+      "family": "side",
+      "success": true
+    }
+  ],
+  "scope": "One native Gazebo commissioning mission, known geometry; not hardware or MoveIt. Camera is far from the gripper, so a separate close-up capture is proposed."
+}

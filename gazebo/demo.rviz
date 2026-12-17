@@ -18,10 +18,14 @@ Visualization Manager:
     Background Color: 35; 42; 55
   Views:
     Current:
-      Class: rviz_default_plugins/TopDownOrtho
-      Scale: 500
-      X: 0.0
-      Y: 0.0
+      Class: rviz_default_plugins/Orbit
+      Distance: 0.85
+      Pitch: 0.35
+      Yaw: 0.72
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.15
 Window Geometry:
   Width: 790
   Height: 850

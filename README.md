@@ -1,5 +1,14 @@
 # REGRASP
 
+## Actual Gazebo + RViz2 recording
+
+[![Native Gazebo and RViz2 desktop capture](docs/native/preview.png)](docs/native/mission.mp4)
+
+**[Watch native MP4](docs/native/mission.mp4)** · [Mission telemetry](docs/native/mission.json) · [ROS bag summary](docs/native/bag_info.txt) · [Independent capture review](docs/native/CAPTURE_REVIEW.json) · [Original CI](https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50046857251)
+
+ROS 2 Jazzy / Gazebo Harmonic / RViz2 · 24.5 s · 1600 × 900. First grasp-family attempt failed; the second reached 0.1816 m object height (criterion >0.12 m). A single known-geometry commissioning trial, not hardware or general grasp performance. The original video is preserved.
+
+
 **Native Gazebo / RViz2:** [Commissioning protocol](docs/NATIVE_DEMO.md) · [Native CI and recording](https://github.com/panagiotagrosdouli/REGRASP/actions/workflows/native-demo.yml). Capture and lift success are verified separately.
 
 ## Earlier ROS 2 algorithm visualization (not Gazebo footage)
