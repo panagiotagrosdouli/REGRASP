@@ -1,5 +1,7 @@
 # REGRASP
 
+**Native Gazebo / RViz2:** [Commissioning protocol](docs/NATIVE_DEMO.md) · [Native CI and recording](https://github.com/panagiotagrosdouli/REGRASP/actions/workflows/native-demo.yml). Capture and lift success are verified separately.
+
 ## ROS 2 video demo
 
 [![Recorded algorithm demo](docs/demo/preview.png)](docs/demo/demo.mp4)
