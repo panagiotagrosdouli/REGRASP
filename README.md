@@ -1,5 +1,13 @@
 # REGRASP
 
+## ROS 2 video demo
+
+[![Recorded algorithm demo](docs/demo/preview.png)](docs/demo/demo.mp4)
+
+[Watch MP4](docs/demo/demo.mp4) · [Video and telemetry](docs/demo/README.md) · [CI recording](https://github.com/panagiotagrosdouli/REGRASP/actions/workflows/ros-video.yml). Visualization of executed DDS responses, not physical robot footage.
+
+**Native PyBullet camera:** [Watch physics simulation](docs/demo/physics.mp4) · [Simulation telemetry](docs/demo/physics_telemetry.json). The recording preserves the actual lift outcome.
+
 Bayesian grasp-family selection with feedback from failed or successful grasp attempts.
 
 **Status:** v0.1 executable CPU-only research baseline. All experiments use synthetic data; no real robot, ROS 2 integration, scientific novelty or production readiness is claimed.
@@ -36,9 +44,3 @@ License: MIT.
 ## ROS 2 Jazzy research adapter
 
 [Interface and demo](docs/ROS2.md) · [ROS 2 CI](https://github.com/panagiotagrosdouli/REGRASP/actions/workflows/ros2.yml).
-
-## ROS 2 video demo
-
-[![Recorded algorithm demo](docs/demo/preview.png)](docs/demo/demo.mp4)
-
-[Video and telemetry](docs/demo/README.md) · [CI recording](https://github.com/panagiotagrosdouli/REGRASP/actions/workflows/ros-video.yml). Visualization of executed DDS responses, not physical robot footage.
