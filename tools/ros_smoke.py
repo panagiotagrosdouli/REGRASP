@@ -28,7 +28,7 @@ def main():
         assert responses["valid"]["ok"] and not responses["invalid"]["ok"]
         result=responses["valid"]["result"]
         assert result["suggested_family"] in ("power","side")
-    assert result["posterior"]["pinch"]==[1,2]
+        assert result["posterior"]["pinch"]==[1,2]
         out=Path("results/ros-smoke.json");out.parent.mkdir(exist_ok=True)
         out.write_text(json.dumps({"scope":"ROS 2 DDS round-trip with synthetic fixture","responses":responses},indent=2)+"\n")
         print(out.read_text())
