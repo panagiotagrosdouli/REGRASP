@@ -1,0 +1,26 @@
+{
+  "scope": "Observed GitHub Actions output; DDS synthetic fixture, not physical hardware",
+  "run": "https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50031711262",
+  "job": 154230907705,
+  "tests_passed": 11,
+  "valid_request_passed": true,
+  "invalid_request_rejected": true,
+  "valid_result": {
+    "suggested_family": "power",
+    "posterior": {
+      "pinch": [
+        1,
+        2
+      ],
+      "power": [
+        1,
+        1
+      ],
+      "side": [
+        1,
+        1
+      ]
+    }
+  },
+  "benchmark_run": "https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50030726615"
+}
