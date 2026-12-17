@@ -1,0 +1,15 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50036768352",
+  "job": 154248310205,
+  "scope": "observed native PyBullet CI summary; raw attempts in artifact",
+  "result": {
+    "fixed": {
+      "success_rate": 0,
+      "mean_attempts": 1
+    },
+    "retry": {
+      "success_rate": 0,
+      "mean_attempts": 2
+    }
+  }
+}
