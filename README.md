@@ -1,5 +1,30 @@
 # REGRASP
 
-Failure-aware grasp candidate selection.
+Bayesian grasp-family selection with feedback from failed or successful grasp attempts.
 
-CPU-only research prototype; synthetic experiments, not hardware validation.
+**Status:** v0.1 executable CPU-only research baseline. All experiments use synthetic data; no real robot, ROS 2 integration, scientific novelty or production readiness is claimed.
+
+## Quick start
+
+Python 3.10+; no third-party runtime dependencies.
+
+```bash
+python -m regrasp --seed 42 --steps 100
+python -m unittest discover -s tests -v
+```
+
+Add `--output results/run.json` to retain the JSON experiment output. See [experimental protocol](docs/EXPERIMENTS.md).
+
+## Evaluation
+
+Successes and attempts under a fixed retry budget, compared with fixed-order selection on common random numbers.
+
+Related research: [AETHER-GENESIS](https://github.com/panagiotagrosdouli/AETHER-GENESIS). No code dependency or integration is asserted.
+
+## Roadmap
+
+- Validate on independent scenarios and multiple seeds.
+- Implement simulator and real-sensor adapters and stronger baselines.
+- Report failure cases, uncertainty intervals and reproducible configuration.
+
+License: MIT.
