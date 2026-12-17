@@ -1,0 +1,175 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50034098147",
+  "job": 154239099326,
+  "source": "observed completed GitHub Actions job output",
+  "analysis": {
+    "scope": "paired synthetic seed-level percentile bootstrap; marginal intervals without multiplicity adjustment",
+    "baseline": "cumulative",
+    "candidate": "discounted",
+    "draws": 4000,
+    "groups": {
+      "0.9": {
+        "success_rate": {
+          "n": 30,
+          "mean_difference": -0.043000000000000024,
+          "ci95": [
+            -0.049833333333333375,
+            -0.03600000000000002
+          ],
+          "positive": 1,
+          "negative": 29,
+          "ties": 0,
+          "baseline_mean": 0.8973333333333333,
+          "candidate_mean": 0.8543333333333333
+        },
+        "post_shift_success": {
+          "n": 30,
+          "mean_difference": -0.046666666666666676,
+          "ci95": [
+            -0.05700000000000002,
+            -0.03533333333333334
+          ],
+          "positive": 3,
+          "negative": 27,
+          "ties": 0,
+          "baseline_mean": 0.9026666666666667,
+          "candidate_mean": 0.856
+        },
+        "cost_per_episode": {
+          "n": 30,
+          "mean_difference": 0.11940000000000041,
+          "ci95": [
+            0.10173291666666723,
+            0.1376841666666669
+          ],
+          "positive": 29,
+          "negative": 1,
+          "ties": 0,
+          "baseline_mean": 1.6472666666666667,
+          "candidate_mean": 1.766666666666667
+        },
+        "attempts_per_episode": {
+          "n": 30,
+          "mean_difference": 0.08483333333333336,
+          "ci95": [
+            0.07282916666666667,
+            0.0976666666666667
+          ],
+          "positive": 30,
+          "negative": 0,
+          "ties": 0,
+          "baseline_mean": 1.2816666666666667,
+          "candidate_mean": 1.3665
+        }
+      },
+      "0.96": {
+        "success_rate": {
+          "n": 30,
+          "mean_difference": -0.01450000000000001,
+          "ci95": [
+            -0.021166666666666677,
+            -0.008000000000000007
+          ],
+          "positive": 4,
+          "negative": 24,
+          "ties": 2,
+          "baseline_mean": 0.8973333333333333,
+          "candidate_mean": 0.8828333333333334
+        },
+        "post_shift_success": {
+          "n": 30,
+          "mean_difference": -0.014000000000000002,
+          "ci95": [
+            -0.02333333333333333,
+            -0.004666666666666664
+          ],
+          "positive": 6,
+          "negative": 21,
+          "ties": 3,
+          "baseline_mean": 0.9026666666666667,
+          "candidate_mean": 0.8886666666666667
+        },
+        "cost_per_episode": {
+          "n": 30,
+          "mean_difference": 0.059066666666666996,
+          "ci95": [
+            0.04333208333333372,
+            0.07455291666666712
+          ],
+          "positive": 26,
+          "negative": 4,
+          "ties": 0,
+          "baseline_mean": 1.6472666666666667,
+          "candidate_mean": 1.7063333333333337
+        },
+        "attempts_per_episode": {
+          "n": 30,
+          "mean_difference": 0.038333333333333344,
+          "ci95": [
+            0.027162499999999996,
+            0.04916666666666668
+          ],
+          "positive": 28,
+          "negative": 2,
+          "ties": 0,
+          "baseline_mean": 1.2816666666666667,
+          "candidate_mean": 1.32
+        }
+      },
+      "0.99": {
+        "success_rate": {
+          "n": 30,
+          "mean_difference": -0.005166666666666671,
+          "ci95": [
+            -0.011000000000000013,
+            0.0010000000000000009
+          ],
+          "positive": 9,
+          "negative": 18,
+          "ties": 3,
+          "baseline_mean": 0.8973333333333333,
+          "candidate_mean": 0.8921666666666667
+        },
+        "post_shift_success": {
+          "n": 30,
+          "mean_difference": -0.008666666666666663,
+          "ci95": [
+            -0.015999999999999993,
+            -0.000666666666666671
+          ],
+          "positive": 9,
+          "negative": 18,
+          "ties": 3,
+          "baseline_mean": 0.9026666666666667,
+          "candidate_mean": 0.894
+        },
+        "cost_per_episode": {
+          "n": 30,
+          "mean_difference": 0.017200000000000097,
+          "ci95": [
+            0.004399166666666718,
+            0.029335416666666784
+          ],
+          "positive": 21,
+          "negative": 9,
+          "ties": 0,
+          "baseline_mean": 1.6472666666666667,
+          "candidate_mean": 1.6644666666666668
+        },
+        "attempts_per_episode": {
+          "n": 30,
+          "mean_difference": 0.005833333333333372,
+          "ci95": [
+            -0.0033333333333332845,
+            0.015000000000000029
+          ],
+          "positive": 16,
+          "negative": 11,
+          "ties": 3,
+          "baseline_mean": 1.2816666666666667,
+          "candidate_mean": 1.2875
+        }
+      }
+    }
+  }
+}
