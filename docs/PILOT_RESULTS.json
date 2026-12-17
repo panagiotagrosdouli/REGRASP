@@ -1,0 +1,25 @@
+{
+  "scope": "Single synthetic pilot run; not hardware or external validation",
+  "source": "GitHub Actions Python 3.12 job log",
+  "run_url": "https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50025786288",
+  "evaluated_commit": "3dddf8e3dd36b0483d6b240f62fe3d763d8854a9",
+  "seed": 42,
+  "steps": 100,
+  "unit_tests": {
+    "passed": 3,
+    "total": 3
+  },
+  "metrics": {
+    "fixed": {
+      "successes": 86,
+      "attempts": 187,
+      "episodes": 100
+    },
+    "adaptive": {
+      "successes": 91,
+      "attempts": 118,
+      "episodes": 100
+    }
+  },
+  "interpretation": "Pilot outcome; multiple independent seeds and stronger baselines required."
+}
