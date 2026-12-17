@@ -1,0 +1,18 @@
+
+Files:             bag_0.mcap
+Bag size:          1.2 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          23.605723982s
+Start:             Dec 17 2026 12:03:39.637851761 (1797509019.637851761)
+End:               Dec 17 2026 12:04:03.243575743 (1797509043.243575743)
+Messages:          14660
+Topic information: Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 11471 | Serialization Format: cdr
+                   Topic: /demo/markers | Type: visualization_msgs/msg/MarkerArray | Count: 503 | Serialization Format: cdr
+                   Topic: /demo/status | Type: std_msgs/msg/String | Count: 503 | Serialization Format: cdr
+                   Topic: /gripper/left_close | Type: std_msgs/msg/Float64 | Count: 503 | Serialization Format: cdr
+                   Topic: /gripper/lift | Type: std_msgs/msg/Float64 | Count: 503 | Serialization Format: cdr
+                   Topic: /gripper/right_close | Type: std_msgs/msg/Float64 | Count: 503 | Serialization Format: cdr
+                   Topic: /model/object/pose | Type: tf2_msgs/msg/TFMessage | Count: 674 | Serialization Format: cdr
+Service:           0
+Service information: 
