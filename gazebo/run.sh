@@ -11,7 +11,17 @@ pids=();recorder="";bag=""
 stop(){ bounded_stop "$recorder" recorder || true; bounded_stop "$bag" bag || true; for p in "${pids[@]}"; do kill -TERM "$p" 2>/dev/null || true; done; }
 trap stop EXIT
 launch(){ local name="$1";shift;"$@" >"$out/$name.log" 2>&1 & pids+=("$!"); }
-launch openbox openbox
+# Xvfb can accept connections only after the wrapper's first readiness probe.
+for attempt in $(seq 1 8); do
+  openbox >>"$out/openbox.log" 2>&1 & wm=$!
+  sleep 2
+  if kill -0 "$wm" 2>/dev/null && wmctrl -m >"$out/window_manager.txt" 2>&1; then
+    pids+=("$wm"); break
+  fi
+  kill "$wm" 2>/dev/null || true
+  wait "$wm" 2>/dev/null || true
+done
+wmctrl -m || { cat "$out/openbox.log"; exit 1; }
 launch gazebo gz sim -r gazebo/world.sdf
 args=('/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock' '/model/object/pose@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V')
 topics=(/clock /demo/markers /demo/status /model/object/pose)
@@ -29,7 +39,7 @@ for i in $(seq 1 70);do
  [[ -n "$gzwin" && -n "$rvwin" && "$gzwin" != "$rvwin" ]] && break
  sleep 1
 done
-[[ -n "$gzwin" && -n "$rvwin" && "$gzwin" != "$rvwin" ]] || { cat "$out/windows.txt";exit 1; }
+[[ -n "$gzwin" && -n "$rvwin" && "$gzwin" != "$rvwin" ]] || { cat "$out/windows.txt"; for log in openbox gazebo rviz bridge; do echo "=== $log ==="; tail -40 "$out/$log.log"; done;exit 1; }
 for w in "$gzwin" "$rvwin";do wmctrl -i -r "$w" -b remove,maximized_vert,maximized_horz || true;done
 wmctrl -i -r "$gzwin" -e 0,0,0,790,850
 wmctrl -i -r "$rvwin" -e 0,800,0,790,850
