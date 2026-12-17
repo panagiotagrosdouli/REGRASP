@@ -1,0 +1,3140 @@
+{
+  "project": "REGRASP",
+  "scope": "actual ROS 2 DDS responses to synthetic algorithm inputs; not physical robot footage",
+  "frames": [
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 42,
+        "feedback": [],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-0",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              1,
+              1
+            ],
+            "power": [
+              1,
+              1
+            ],
+            "side": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.8545010000062803
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 43,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-1",
+        "ok": true,
+        "result": {
+          "suggested_family": "side",
+          "posterior": {
+            "pinch": [
+              2,
+              1
+            ],
+            "power": [
+              1,
+              1
+            ],
+            "side": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3864509999971233
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 44,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-2",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              2,
+              1
+            ],
+            "power": [
+              2,
+              1
+            ],
+            "side": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3398890000028132
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 45,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-3",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              2,
+              1
+            ],
+            "power": [
+              2,
+              1
+            ],
+            "side": [
+              2,
+              1
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2795510000055401
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 46,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-4",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              3,
+              1
+            ],
+            "power": [
+              2,
+              1
+            ],
+            "side": [
+              2,
+              1
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.27903000000151224
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 47,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-5",
+        "ok": true,
+        "result": {
+          "suggested_family": "side",
+          "posterior": {
+            "pinch": [
+              3,
+              1
+            ],
+            "power": [
+              2,
+              2
+            ],
+            "side": [
+              2,
+              1
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.31231900000250334
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 48,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-6",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              3,
+              1
+            ],
+            "power": [
+              2,
+              2
+            ],
+            "side": [
+              2,
+              2
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.31253699999922446
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 49,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-7",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              3,
+              2
+            ],
+            "power": [
+              2,
+              2
+            ],
+            "side": [
+              2,
+              2
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2793599999932894
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 50,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-8",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              3,
+              2
+            ],
+            "power": [
+              3,
+              2
+            ],
+            "side": [
+              2,
+              2
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3145630000034316
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 51,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-9",
+        "ok": true,
+        "result": {
+          "suggested_family": "side",
+          "posterior": {
+            "pinch": [
+              3,
+              2
+            ],
+            "power": [
+              3,
+              2
+            ],
+            "side": [
+              3,
+              2
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3253459999967845
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 52,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-10",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              4,
+              2
+            ],
+            "power": [
+              3,
+              2
+            ],
+            "side": [
+              3,
+              2
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.37365699999725166
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 53,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-11",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              4,
+              2
+            ],
+            "power": [
+              4,
+              2
+            ],
+            "side": [
+              3,
+              2
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.41980599999646984
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 54,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-12",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              4,
+              2
+            ],
+            "power": [
+              4,
+              2
+            ],
+            "side": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.31145299999479903
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 55,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-13",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              5,
+              2
+            ],
+            "power": [
+              4,
+              2
+            ],
+            "side": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.4056530000013936
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 56,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-14",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              5,
+              2
+            ],
+            "power": [
+              5,
+              2
+            ],
+            "side": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3120239999958585
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 57,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-15",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              5,
+              2
+            ],
+            "power": [
+              5,
+              2
+            ],
+            "side": [
+              3,
+              4
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2786729999968429
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 58,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-16",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              6,
+              2
+            ],
+            "power": [
+              5,
+              2
+            ],
+            "side": [
+              3,
+              4
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.26547500000617674
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 59,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-17",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              6,
+              2
+            ],
+            "power": [
+              6,
+              2
+            ],
+            "side": [
+              3,
+              4
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3005810000047404
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 60,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-18",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              6,
+              2
+            ],
+            "power": [
+              6,
+              2
+            ],
+            "side": [
+              3,
+              5
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.25987600000121347
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 61,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-19",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              6,
+              3
+            ],
+            "power": [
+              6,
+              2
+            ],
+            "side": [
+              3,
+              5
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.27488399999242574
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 62,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-20",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              6,
+              3
+            ],
+            "power": [
+              7,
+              2
+            ],
+            "side": [
+              3,
+              5
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2994069999999738
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 63,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-21",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              6,
+              3
+            ],
+            "power": [
+              7,
+              2
+            ],
+            "side": [
+              3,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2556050000066534
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 64,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-22",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              7,
+              3
+            ],
+            "power": [
+              7,
+              2
+            ],
+            "side": [
+              3,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.25367699998923854
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 65,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-23",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              7,
+              3
+            ],
+            "power": [
+              7,
+              3
+            ],
+            "side": [
+              3,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3070019999995566
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 66,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-24",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              7,
+              3
+            ],
+            "power": [
+              7,
+              3
+            ],
+            "side": [
+              4,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.3006360000057384
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 67,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-25",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              7,
+              4
+            ],
+            "power": [
+              7,
+              3
+            ],
+            "side": [
+              4,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2798170000062328
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 68,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-26",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              7,
+              4
+            ],
+            "power": [
+              7,
+              4
+            ],
+            "side": [
+              4,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2999519999917766
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 69,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-27",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              7,
+              4
+            ],
+            "power": [
+              7,
+              4
+            ],
+            "side": [
+              5,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.30197499999928823
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 70,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-28",
+        "ok": true,
+        "result": {
+          "suggested_family": "power",
+          "posterior": {
+            "pinch": [
+              8,
+              4
+            ],
+            "power": [
+              7,
+              4
+            ],
+            "side": [
+              5,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.27045699999916906
+    },
+    {
+      "label": "Synthetic grasp outcome feedback",
+      "payload": {
+        "context": "small",
+        "seed": 71,
+        "feedback": [
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          },
+          {
+            "context": "small",
+            "family": "side",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "pinch",
+            "success": true
+          },
+          {
+            "context": "small",
+            "family": "power",
+            "success": false
+          }
+        ],
+        "excluded": []
+      },
+      "reply": {
+        "id": "demo-29",
+        "ok": true,
+        "result": {
+          "suggested_family": "pinch",
+          "posterior": {
+            "pinch": [
+              8,
+              4
+            ],
+            "power": [
+              7,
+              5
+            ],
+            "side": [
+              5,
+              6
+            ]
+          }
+        }
+      },
+      "roundtrip_ms": 0.2804590000096141
+    }
+  ]
+}
