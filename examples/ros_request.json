@@ -1,0 +1,14 @@
+{
+  "context": "small",
+  "seed": 42,
+  "feedback": [
+    {
+      "context": "small",
+      "family": "pinch",
+      "success": false
+    }
+  ],
+  "excluded": [
+    "pinch"
+  ]
+}
