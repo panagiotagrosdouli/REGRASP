@@ -1,6 +1,7 @@
 """Run real ROS 2 DDS request/reply demo and retain the responses."""
 import json,os,signal,subprocess,sys,time
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import rclpy
 from std_msgs.msg import String
 

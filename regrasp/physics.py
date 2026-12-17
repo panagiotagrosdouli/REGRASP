@@ -3,7 +3,7 @@ import argparse,json,math,random
 from pathlib import Path
 from statistics import mean
 
-def mission(seed,policy):
+def mission(seed,policy,capture=None):
     import pybullet as p
     if policy not in ("fixed","retry"):raise ValueError("unknown policy")
     rng=random.Random(seed)
@@ -15,17 +15,23 @@ def mission(seed,policy):
         p.setTimeStep(1/240,physicsClientId=client)
         plane=p.createCollisionShape(p.GEOM_PLANE,physicsClientId=client)
         p.createMultiBody(0,plane,physicsClientId=client)
+        visual_obj=p.createVisualShape(p.GEOM_BOX,halfExtents=[width/2,.025,.03],rgbaColor=[.95,.58,.18,1],physicsClientId=client) if capture else -1
+        visual_finger=p.createVisualShape(p.GEOM_BOX,halfExtents=[.008,.035,.035],rgbaColor=[.18,.72,.84,1],physicsClientId=client) if capture else -1
+        tick=0
         objshape=p.createCollisionShape(p.GEOM_BOX,halfExtents=[width/2,.025,.03],physicsClientId=client)
         shape=p.createCollisionShape(p.GEOM_BOX,halfExtents=[.008,.035,.035],physicsClientId=client)
         attempts=[]
         for attempt in range(2 if policy=="retry" else 1):
-            obj=p.createMultiBody(mass,objshape,basePosition=[offset,0,.031],physicsClientId=client)
+            obj=p.createMultiBody(mass,objshape,baseVisualShapeIndex=visual_obj,basePosition=[offset,0,.031],physicsClientId=client)
             p.changeDynamics(obj,-1,lateralFriction=friction,physicsClientId=client)
             center=0 if attempt==0 else offset # idealized observable object position for retry
-            fingers=[p.createMultiBody(0,shape,basePosition=[center+s*.08,0,.035],physicsClientId=client) for s in (-1,1)]
+            fingers=[p.createMultiBody(0,shape,baseVisualShapeIndex=visual_finger,basePosition=[center+s*.08,0,.035],physicsClientId=client) for s in (-1,1)]
             for f in fingers:p.changeDynamics(f,-1,lateralFriction=1.2,physicsClientId=client)
             def step(n):
-                for _ in range(n):p.stepSimulation(physicsClientId=client)
+                nonlocal tick
+                for _ in range(n):
+                    p.stepSimulation(physicsClientId=client);tick+=1
+                    if capture and tick%8==0:capture(p,client,obj,attempt+1,tick)
             step(120)
             # Kinematic fingers close to a prescribed aperture. No attachment constraint.
             final=width/2+.006

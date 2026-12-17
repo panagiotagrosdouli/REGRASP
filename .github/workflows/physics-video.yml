@@ -1,0 +1,51 @@
+name: Native PyBullet camera demo
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'regrasp/physics.py'
+      - 'tools/physics_video.py'
+      - '.github/workflows/physics-video.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==1.26.4 pybullet==3.2.7 pillow==11.3.0
+      - run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python tools/physics_video.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pybullet-native-video
+          path: |
+            results/physics-demo/physics.mp4
+            results/physics-demo/physics_telemetry.json
+            results/physics-demo/physics_SHA256SUMS
+      - name: Publish native camera media
+        if: github.ref == 'refs/heads/main'
+        run: |
+          set -e
+          mkdir -p /tmp/physics-media
+          cp results/physics-demo/{physics.mp4,physics_telemetry.json,physics_SHA256SUMS} /tmp/physics-media/
+          printf 'Source commit: %s\nWorkflow run: https://github.com/%s/actions/runs/%s\n' "$GITHUB_SHA" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" > /tmp/physics-media/physics_provenance.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout -B media-publication origin/main
+            mkdir -p docs/demo
+            cp /tmp/physics-media/* docs/demo/
+            git add docs/demo/
+            git diff --cached --quiet && exit 0
+            git commit -m "Publish native PyBullet camera demo [skip ci]"
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
