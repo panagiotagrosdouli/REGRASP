@@ -1,5 +1,12 @@
 # REGRASP
 
+## Native Gazebo / RViz2 — close-up recording
+
+[![Actual close-up simulator capture](docs/native-closeup/preview.png)](docs/native-closeup/mission.mp4)
+
+[Watch close-up MP4](docs/native-closeup/mission.mp4) · [Measured mission](docs/native-closeup/mission.json) · [CI](https://github.com/panagiotagrosdouli/REGRASP/actions/runs/50049401998). 26.1 s, second grasp attempt reached 0.1816 m; first attempt failed. Known-geometry simulation, not hardware validation. Earlier capture remains available.
+
+
 ## Actual Gazebo + RViz2 recording
 
 [![Native Gazebo and RViz2 desktop capture](docs/native/preview.png)](docs/native/mission.mp4)
